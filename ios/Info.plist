@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>kr.ember.tide</string>
+<key>CFBundleExecutable</key><string>EmberTide</string>
+<key>CFBundleName</key><string>EmberTide</string>
+<key>CFBundleDisplayName</key><string>잿빛 조수</string>
+<key>CFBundleDevelopmentRegion</key><string>ko</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleIconFiles</key><array><string>Keeper60</string></array>
+<key>LSRequiresIPhoneOS</key><true/>
+<key>UIDeviceFamily</key><array><integer>1</integer></array>
+<key>UILaunchScreen</key><dict/>
+<key>NSLocalNetworkUsageDescription</key><string>비공개 항구 서버에 연결해 기록과 순위를 저장합니다.</string>
+<key>NSAppTransportSecurity</key><dict>
+<key>NSAllowsLocalNetworking</key><true/>
+<key>NSExceptionDomains</key><dict><key>127.0.0.1</key><dict><key>NSExceptionAllowsInsecureHTTPLoads</key><true/></dict></dict>
+</dict>
+<key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string></array>
+<key>MinimumOSVersion</key><string>15.0</string>
+</dict></plist>
